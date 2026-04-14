@@ -1,0 +1,27 @@
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .hide-print, .sidebar, .page-header, .mobile-header {
+    display: none !important;
+  }
+  
+  .main-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .print-panel {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  /* Make sure background colors print correctly if user's browser has background graphics disabled */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
